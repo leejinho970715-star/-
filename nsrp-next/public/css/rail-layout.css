@@ -512,7 +512,37 @@ body[data-darkmode="on"] #wrap { background-color: var(--rail-background); }
   text-align: center;
   cursor: pointer;
 }
-.rail-dot-operators button[aria-pressed="true"] { border-color: #2460f4; }
+.rail-dot-operators button[aria-pressed="true"] {
+  position: relative;
+  border-color: #d6d6d6;
+}
+@property --rail-operator-border-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+@keyframes rail-operator-border-orbit {
+  to { --rail-operator-border-angle: 360deg; }
+}
+@supports (mask-composite: exclude) {
+  @media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+    .rail-dot-operators button[aria-pressed="true"]::after {
+      position: absolute;
+      inset: -2px;
+      padding: 2px;
+      border-radius: inherit;
+      background: conic-gradient(from var(--rail-operator-border-angle), transparent, #14141426 18deg, #151515a6 42deg, #080808 58deg, #252525 67deg, transparent 90deg);
+      mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      mask-composite: exclude;
+      pointer-events: none;
+      animation: rail-operator-border-orbit 3s linear infinite;
+      content: "";
+    }
+  }
+}
+@media (forced-colors: active) {
+  .rail-dot-operators button[aria-pressed="true"] { border-color: Highlight; }
+}
 .rail-dot-operators button:hover .rail-dot-operators__name { text-decoration: underline; }
 .rail-dot-operators__mark {
   display: grid;
