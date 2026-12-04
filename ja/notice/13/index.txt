@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:I[8640,[],""]
+3:I[4383,[],""]
+7:"static/chunks/4134-fac928426706174f.js"
+8:"static/chunks/3985-eab24afeb20083c8.js"
+9:"static/chunks/5122-786fb1591d79177b.js"
+a:"static/chunks/6485-afb7b833520fdab9.js"
+b:"static/chunks/app/(japanese)/ja/layout-8b4510b9ac927f32.js"
+c:I[2752,["4134","$7","3985","$8","5122","$9","6485","$a","3792","$b"],"Providers"]
+d:I[6708,["4134","$7","3985","$8","5122","$9","6485","$a","3792","$b"],"LocaleProvider"]
+e:I[948,["4134","$7","3985","$8","5122","$9","6485","$a","3792","$b"],"default"]
+12:"static/chunks/4319-972c9c8746a6e705.js"
+13:"static/chunks/6295-fda2ad980136f05d.js"
+14:"static/chunks/app/(japanese)/ja/notice/%5Bid%5D/page-4a79aa4ee54ac4ad.js"
+15:I[2859,["4134","$7","4319","$12","6295","$13","1706","$14"],"default"]
+17:I[9434,[],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[9434,[],"$1a"]
+1d:"MetadataBoundary"
+1e:I[9434,[],"$1d"]
+20:I[6489,[],"default",1]
+:HL["/-/_next/static/css/85690ae3bd67c621.css","style"]
+:HL["/-/_next/static/css/4ef2bca532e08c42.css","style"]
+4:X
+11:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L15",null,{"params":"$@16"}],null,["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":false,"v":null}}]]
+10:[["children",{"s":{"n":"id","t":"d","k":"13","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$4"},"c":"$Q11"}]]
+f:[["children",{"s":"notice","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$4"},"c":"$Q10"}]]
+6:[["children",{"s":"ja","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/-/_next/static/css/85690ae3bd67c621.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/-/_next/static/css/4ef2bca532e08c42.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ja","children":["$","body",null,{"className":"__variable_064495 antialiased","children":["$","$Lc",null,{"children":["$","$Ld",null,{"locale":"ja","children":["$","$Le",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],"p":false,"v":null},"c":"$Qf"}]]
+5:[["children",{"s":"(japanese)","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$4"},"c":"$Q6"}]]
+0:{"P":null,"c":["","ja","notice","13",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$4"},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":"$L1f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$20",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"yCFAL4_XPpGhCYjiJwjlf"}
+4:C
+16:{"id":"13"}
+1c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+21:I[6879,[],"IconMark"]
+19:null
+1f:[["$","title","0",{"children":"お知らせ | 新ソウル工廠"}],["$","meta","1",{"name":"description","content":"韓国の鉄道車両を中心に、さまざまな鉄道ドット絵を公開しています。作品の閲覧や制作依頼はこちら。"}],["$","link","2",{"rel":"canonical","href":"https://nsrp.co.kr/ja/notice/13/"}],["$","link","3",{"rel":"alternate","hrefLang":"ko","href":"https://nsrp.co.kr/notice/13/"}],["$","link","4",{"rel":"alternate","hrefLang":"ja","href":"https://nsrp.co.kr/ja/notice/13/"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"https://nsrp.co.kr/notice/13/"}],["$","link","6",{"rel":"icon","href":"/-/favicon.ico?7cdb6b752c191bc2","type":"image/x-icon","sizes":"1254x1254"}],["$","$L21","7",{}]]

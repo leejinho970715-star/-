@@ -1,0 +1,45 @@
+1:"$Sreact.fragment"
+2:I[8640,[],""]
+3:I[4383,[],""]
+8:"static/chunks/4134-fac928426706174f.js"
+9:"static/chunks/3985-eab24afeb20083c8.js"
+a:"static/chunks/5122-786fb1591d79177b.js"
+b:"static/chunks/6485-afb7b833520fdab9.js"
+c:"static/chunks/app/(public)/layout-464d03da5f44a4ad.js"
+d:I[2752,["4134","$8","3985","$9","5122","$a","6485","$b","1816","$c"],"Providers"]
+e:"static/chunks/9086-bd9443910e14276b.js"
+f:"static/chunks/app/(public)/dot/%5Bid%5D/page-8ae2a82a412756ac.js"
+10:I[6708,["9086","$e","9047","$f"],"LocaleProvider"]
+11:I[948,["4134","$8","3985","$9","5122","$a","6485","$b","1816","$c"],"default"]
+16:"LoadingBoundaryProvider"
+17:I[8640,[],"$16"]
+1a:"LocalizedContent"
+1b:I[6708,["9086","$e","9047","$f"],"$1a"]
+1c:I[9434,[],"OutletBoundary"]
+1d:"$Sreact.suspense"
+20:"ViewportBoundary"
+21:I[9434,[],"$20"]
+22:"MetadataBoundary"
+23:I[9434,[],"$22"]
+24:I[6879,[],"IconMark"]
+:HL["/-/_next/static/css/85690ae3bd67c621.css","style"]
+:HL["/-/_next/static/css/4ef2bca532e08c42.css","style"]
+5:X
+5:C
+6:X
+19:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"className":"rail-dot-detail rail-dot-detail--empty","children":[["$","h1",null,{"children":["$","$L1b",null,{"text":"공단화물열차"}]}],["$","p",null,{"children":["$","$L1b",null,{"text":"아직 등록된 차량 편성 정보가 없습니다."}]}]]}],null,["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}],"p":"$@1f","v":null,"s":"$6"}}]]
+15:[["children",{"s":{"n":"id","t":"d","k":"34","s":[]},"h":100,"d":{"r":["$","$L17",null,{"loading":[["$","div","l",{"style":{"position":"fixed","inset":0,"zIndex":9999,"display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center","backgroundColor":"rgba(0, 0, 0, 0.4)","gap":"20px"},"children":[["$","div",null,{"style":{"width":"48px","height":"48px","border":"4px solid rgba(255,255,255,0.15)","borderTop":"4px solid #fff","borderRadius":"50%","animation":"spin 0.8s linear infinite"}}],["$","style",null,{"children":"@keyframes spin { to { transform: rotate(360deg); } }"}]]}],[],null],"children":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}]}],"p":"$@18","v":null,"s":"$6"},"c":"$Q19"}]]
+13:[["children",{"s":"dot","h":104,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@14","v":null,"s":"$6"},"c":"$Q15"}]]
+7:[["children",{"s":"(public)","h":120,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/-/_next/static/css/85690ae3bd67c621.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/-/_next/static/css/4ef2bca532e08c42.css","precedence":"next"}]],["$","html",null,{"lang":"ko","children":["$","body",null,{"className":"__variable_064495 antialiased","children":["$","$Ld",null,{"children":["$","$L10",null,{"locale":"ko","children":["$","$L11",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]}]}]]}],"p":"$@12","v":null,"s":"$6"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":88,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@4","v":"$5","s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"철도도트 | 신서울공작창"}],["$","meta","1",{"name":"description","content":"다양한 철도 도트를 게시하고 있습니다. 많은 관람 바랍니다."}],["$","link","2",{"rel":"canonical","href":"https://nsrp.co.kr/dot/34/"}],["$","link","3",{"rel":"alternate","hrefLang":"ko","href":"https://nsrp.co.kr/dot/34/"}],["$","link","4",{"rel":"alternate","hrefLang":"ja","href":"https://nsrp.co.kr/ja/dot/34/"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"https://nsrp.co.kr/dot/34/"}],["$","link","6",{"rel":"icon","href":"/-/favicon.ico?7cdb6b752c191bc2","type":"image/x-icon","sizes":"1254x1254"}],["$","$L24","7",{}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$6"}},"a":"$@26","u":"$@27","b":"yCFAL4_XPpGhCYjiJwjlf"}
+1e:null
+6:300
+27:true
+6:C
+26:0
+18:"$undefined"
+14:"$undefined"
+12:"$undefined"
+4:"$undefined"
+25:"$undefined"
+1f:"$undefined"

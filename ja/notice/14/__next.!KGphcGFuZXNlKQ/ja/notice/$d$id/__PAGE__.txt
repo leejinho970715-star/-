@@ -1,0 +1,46 @@
+1:"$Sreact.fragment"
+2:I[8640,[],""]
+3:I[4383,[],""]
+a:"static/chunks/4134-fac928426706174f.js"
+b:"static/chunks/3985-eab24afeb20083c8.js"
+c:"static/chunks/5122-786fb1591d79177b.js"
+d:"static/chunks/6485-afb7b833520fdab9.js"
+e:"static/chunks/app/(japanese)/ja/layout-8b4510b9ac927f32.js"
+f:I[2752,["4134","$a","3985","$b","5122","$c","6485","$d","3792","$e"],"Providers"]
+10:I[6708,["4134","$a","3985","$b","5122","$c","6485","$d","3792","$e"],"LocaleProvider"]
+11:I[948,["4134","$a","3985","$b","5122","$c","6485","$d","3792","$e"],"default"]
+18:"static/chunks/4319-972c9c8746a6e705.js"
+19:"static/chunks/6295-fda2ad980136f05d.js"
+1a:"static/chunks/app/(japanese)/ja/notice/%5Bid%5D/page-4a79aa4ee54ac4ad.js"
+1b:I[2859,["4134","$a","4319","$18","6295","$19","1706","$1a"],"default"]
+1d:I[9434,[],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[9434,[],"$21"]
+23:"MetadataBoundary"
+24:I[9434,[],"$23"]
+25:I[6879,[],"IconMark"]
+:HL["/-/_next/static/css/85690ae3bd67c621.css","style"]
+:HL["/-/_next/static/css/4ef2bca532e08c42.css","style"]
+5:X
+5:C
+6:X
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"params":"$@1c"}],null,["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$6"}}]]
+15:[["children",{"s":{"n":"id","t":"d","k":"14","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@16","v":"$5","s":"$6"},"c":"$Q17"}]]
+13:[["children",{"s":"notice","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@14","v":"$5","s":"$6"},"c":"$Q15"}]]
+9:[["children",{"s":"ja","h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/-/_next/static/css/85690ae3bd67c621.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/-/_next/static/css/4ef2bca532e08c42.css","precedence":"next"}]],["$","html",null,{"lang":"ja","children":["$","body",null,{"className":"__variable_064495 antialiased","children":["$","$Lf",null,{"children":["$","$L10",null,{"locale":"ja","children":["$","$L11",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]}]}]}]}]]}],"p":"$@12","v":null,"s":"$6"},"c":"$Q13"}]]
+7:[["children",{"s":"(japanese)","h":112,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@8","v":"$5","s":"$6"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@4","v":"$5","s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"お知らせ | 新ソウル工廠"}],["$","meta","1",{"name":"description","content":"韓国の鉄道車両を中心に、さまざまな鉄道ドット絵を公開しています。作品の閲覧や制作依頼はこちら。"}],["$","link","2",{"rel":"canonical","href":"https://nsrp.co.kr/ja/notice/14/"}],["$","link","3",{"rel":"alternate","hrefLang":"ko","href":"https://nsrp.co.kr/notice/14/"}],["$","link","4",{"rel":"alternate","hrefLang":"ja","href":"https://nsrp.co.kr/ja/notice/14/"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"https://nsrp.co.kr/notice/14/"}],["$","link","6",{"rel":"icon","href":"/-/favicon.ico?7cdb6b752c191bc2","type":"image/x-icon","sizes":"1254x1254"}],["$","$L25","7",{}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$6"}},"a":"$@27","u":"$@28","b":"yCFAL4_XPpGhCYjiJwjlf"}
+1c:{"id":"14"}
+1f:null
+6:300
+28:true
+6:C
+27:0
+16:"$undefined"
+14:"$undefined"
+12:"$undefined"
+8:"$undefined"
+4:"$undefined"
+26:"$undefined"
+20:"$undefined"

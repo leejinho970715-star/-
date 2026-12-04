@@ -1,0 +1,720 @@
+/* CSS Fixes for nsrp-next */
+
+/* Fix 0: section.home 반응형 수정 */
+#wrap > div > section.home {
+  width: 100%;
+  max-width: 1920px;
+  height: auto;
+  min-height: auto;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  padding: 60px 20px 80px;
+}
+
+#wrap > div > section.home > h2 {
+  font-size: clamp(30px, 5vw, 50px);
+  text-align: center;
+  padding: 50px 20px;
+}
+
+#wrap > div > section.home > p {
+  font-size: clamp(16px, 2vw, 20px);
+  line-height: 1.6;
+  padding: 0 20px 30px;
+  text-align: center;
+}
+
+#wrap > div > section.home > .slides-container {
+  display: flex;
+  position: relative;
+  width: 600%;
+  overflow: hidden;
+}
+
+#wrap > div > section.home > .slides-container > p {
+  width: calc(100vw / 1);
+  max-width: 1920px;
+  height: 60vw;
+  max-height: 800px;
+  min-height: 300px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  flex-shrink: 0;
+}
+
+#wrap > div > section.home > .slides-container > p > a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#wrap > div > section.home > .pagination {
+  position: relative;
+  margin-top: 20px;
+}
+
+#wrap > div > section.home > .pagination > ul {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 20px;
+  flex-wrap: wrap;
+}
+
+#wrap > div > section.home > .pagination > ul > li {
+  width: calc((100% - 50px) / 6);
+  max-width: 300px;
+  min-width: 80px;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 3px solid #f00;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+#wrap > div > section.home > .pagination > ul > li > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  font-size: 0;
+  text-align: center;
+}
+
+#wrap > div > section.home > .pagination > ul > li > a:hover {
+  font-size: clamp(12px, 2vw, 30px);
+  color: #fff;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+}
+
+#wrap > div > section.home > button {
+  position: relative;
+  display: block;
+  width: calc(100% - 40px);
+  max-width: 1800px;
+  height: 60px;
+  margin: 30px auto 0;
+  border: 1px solid #000;
+  background-color: #000;
+  border-radius: 20px;
+  z-index: 100;
+  left: auto;
+  top: auto;
+}
+
+#wrap > div > section.home > button > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: #fff;
+  text-align: center;
+  font-size: clamp(14px, 2vw, 20px);
+  text-decoration: none;
+}
+
+#wrap > div > section.home > button > a:hover {
+  font-weight: 800;
+  text-decoration: underline;
+}
+
+/* 태블릿 */
+@media screen and (max-width: 1200px) {
+  #wrap > div > section.home {
+    min-height: auto;
+    padding: 40px 20px 60px;
+  }
+
+  #wrap > div > section.home > .pagination > ul > li {
+    width: calc((100% - 30px) / 6);
+  }
+}
+
+/* 모바일 */
+@media screen and (max-width: 768px) {
+  #wrap > div > section.home,
+  section.home {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: auto !important;
+    height: auto !important;
+    padding: 20px 10px 50px !important;
+    overflow: visible !important;
+  }
+
+  #wrap > div > section.home > h2,
+  section.home > h2 {
+    width: 100% !important;
+    padding: 20px 10px !important;
+    font-size: 24px !important;
+    word-break: keep-all !important;
+  }
+
+  #wrap > div > section.home > p,
+  section.home > p {
+    width: 100% !important;
+    padding: 0 10px 15px !important;
+    font-size: 14px !important;
+    word-break: keep-all !important;
+  }
+
+  #wrap > div > section.home > .slides-container,
+  section.home > .slides-container {
+    width: 100% !important;
+    position: relative !important;
+    overflow: hidden !important;
+  }
+
+  #wrap > div > section.home > .slides-container > p,
+  section.home > .slides-container > p {
+    width: 100% !important;
+    height: 50vw !important;
+    min-height: 150px !important;
+    max-height: 300px !important;
+    background-size: cover !important;
+  }
+
+  #wrap > div > section.home > .pagination > ul {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    gap: 5px;
+    padding: 0 10px;
+  }
+
+  #wrap > div > section.home > .pagination > ul > li {
+    width: calc((100% - 25px) / 3);
+    min-width: 60px;
+  }
+
+  #wrap > div > section.home > button,
+  section.home > button {
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    width: calc(100% - 20px) !important;
+    height: 45px !important;
+    margin: 20px auto 0 !important;
+    font-size: 14px !important;
+  }
+}
+
+/* 소형 모바일 */
+@media screen and (max-width: 480px) {
+  #wrap > div > section.home {
+    min-height: auto;
+  }
+
+  #wrap > div > section.home > .pagination > ul > li {
+    width: calc((100% - 15px) / 3);
+  }
+
+  #wrap > div > section.home > button {
+    height: 45px;
+    border-radius: 10px;
+  }
+}
+
+/* Fix 1: .dote section center alignment */
+#wrap > section.dote {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+#wrap > section.dote > .bgi {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  background-size: cover;
+  background-position: center;
+}
+
+#wrap > section.dote > .bgi > h2 {
+  position: absolute;
+  left: 50%;
+  top: 35%;
+  transform: translateX(-50%);
+  text-align: center;
+  width: 80%;
+}
+
+#wrap > section.dote > .bgi > p {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 300px;
+  max-width: calc(100% - 40px);
+}
+
+@media screen and (max-width: 1200px) {
+  #wrap > section.dote > .bgi {
+    background-size: cover;
+  }
+
+  #wrap > section.dote > .bgi > h2 {
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+  }
+
+  #wrap > section.dote > .bgi > p {
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    max-width: calc(100% - 40px);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #wrap > section.dote {
+    width: 100%;
+    height: auto;
+    min-height: 300px;
+  }
+
+  #wrap > section.dote > .bgi {
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    box-sizing: border-box;
+  }
+
+  #wrap > section.dote > .bgi > h2 {
+    position: static !important;
+    transform: none !important;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  #wrap > section.dote > .bgi > h2 > a {
+    font-size: 1.2rem !important;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+
+  #wrap > section.dote > .bgi > p {
+    position: static !important;
+    transform: none !important;
+    width: auto;
+    margin: 0 auto;
+  }
+
+  #wrap > section.dote > .bgi > p > a {
+    font-size: 1rem;
+    line-height: 50px;
+    height: 50px;
+    padding: 0 20px;
+  }
+}
+
+/* Fix: bg_train section mobile visibility */
+@media screen and (max-width: 768px) {
+  #wrap > section.bg_train {
+    width: 100% !important;
+    height: auto;
+    overflow: hidden;
+  }
+
+  #wrap > section.bg_train > .bg-train__track {
+    height: 200px;
+    background-size: 1600px 200px;
+  }
+
+  #wrap > section.bg_train .bg-train__train {
+    width: auto;
+    height: 57px;
+    top: auto;
+    bottom: 11px;
+  }
+}
+
+/* Fix 2: Footer layout and logo size */
+/* Override Swiper default styles to work with original CSS */
+#wrap > div > main.main_visual {
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: 3 / 2;
+}
+
+#wrap > div > main.main_visual > .section-slides {
+  height: 100% !important;
+  aspect-ratio: 3 / 2;
+}
+
+.main_visual .swiper-hero {
+  width: 100% !important;
+  height: 100% !important;
+  position: absolute !important;
+  top: 0;
+  left: 0;
+}
+
+.main_visual .swiper-hero .swiper-wrapper {
+  height: 100% !important;
+}
+
+.main_visual .swiper-hero .swiper-slide {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Slide items with Supabase images */
+.main_visual .swiper-hero .slide-item {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.main_visual .swiper-hero .slide-item > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.main_visual .swiper-hero .slide-item > a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Swiper pagination bullets - hide default, use custom */
+.main_visual .swiper-pagination {
+  display: none !important;
+}
+
+/* Keep original pagination styles working */
+.main_visual .slides-pagination .swiper-pagination-bullet {
+  list-style: none;
+}
+
+.main_visual .slides-pagination .swiper-pagination-bullet-active {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Mobile responsive */
+@media screen and (max-width: 768px) {
+  #wrap > div > main.main_visual,
+  #wrap > div > main.main_visual > .section-slides {
+    height: auto !important;
+    aspect-ratio: 3 / 2;
+  }
+
+  .main_visual .swiper-hero,
+  .main_visual .swiper-hero .swiper-wrapper,
+  .main_visual .swiper-hero .swiper-slide {
+    height: 100% !important;
+  }
+
+  .main_visual .swiper-hero .slide-item {
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .main_visual .swiper-hero .slide-item > a {
+    height: 100%;
+  }
+}
+
+/* Train Line Logo Styles */
+.train-logo {
+  display: inline-block;
+  max-width: 100px;
+  max-height: 40px;
+  width: auto;
+  height: auto;
+  margin-right: 10px;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
+/* 수도권 1호선 위아래 배치를 위한 flex 레이아웃 */
+.hyperlink_page .list_2 li a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hyperlink_page .list_2 li a .train-logo {
+  margin-right: 0;
+}
+
+@media screen and (max-width: 768px) {
+  .train-logo {
+    max-width: 60px;
+    max-height: 30px;
+    margin-right: 5px;
+  }
+
+  /* list_2 이모티콘 가운데 정렬 */
+  .hyperlink_page .list_2 li {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+  }
+
+  .hyperlink_page .list_2 li a {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 5px !important;
+    text-align: center;
+  }
+
+  .hyperlink_page .list_2 li a .train-logo {
+    display: block;
+    margin: 0 auto !important;
+  }
+}
+
+/* 수도권 1호선 특별 레이아웃 (위아래 배치) */
+.line-1-logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.line-1-logo {
+  display: block !important;
+  margin: 0 !important;
+}
+
+.line-1-text {
+  display: block;
+  text-align: center;
+}
+
+.line-1-special a {
+  justify-content: center !important;
+}
+
+/* Fix: hyperlink_page responsive layout */
+@media screen and (max-width: 1200px) {
+  #wrap > section.hyperlink_page {
+    width: 100% !important;
+    max-width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  #wrap > section.hyperlink_page > ul {
+    width: 100% !important;
+    flex-wrap: wrap;
+    gap: 10px;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  #wrap > section.hyperlink_page > ul > li {
+    flex: 1 1 auto;
+    min-width: 80px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #wrap > section.hyperlink_page {
+    width: 100% !important;
+    padding: 15px;
+    border: none;
+  }
+
+  #wrap > section.hyperlink_page > ul {
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 15px 10px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 20px 10px !important;
+    margin: 0 0 10px 0 !important;
+    line-height: normal !important;
+    border: 1px solid #eee !important;
+    border-radius: 8px;
+    place-items: center !important;
+  }
+
+  #wrap > section.hyperlink_page > ul > li {
+    margin: 0 !important;
+    font-size: 13px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #wrap > section.hyperlink_page > ul > li > a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    text-align: center;
+  }
+
+  #wrap > section.hyperlink_page > ul > li img {
+    width: auto !important;
+    height: auto !important;
+    max-width: var(--logo-width-mobile, 84px) !important;
+    max-height: var(--logo-height-mobile, 30px) !important;
+  }
+
+}
+
+@media screen and (max-width: 768px) {
+  .line-1-logo-container {
+    gap: 3px;
+  }
+}
+
+/* Fix: #announcement 반응형 */
+#wrap > div > #announcement {
+  width: 100%;
+  max-width: 1800px;
+  box-sizing: border-box;
+  padding: 0 20px;
+}
+
+/* Fix: PC 메뉴 위치/간격 조정 */
+#wrap > header > nav.pc_menu > .menu_btn {
+  right: 15%;
+}
+#wrap > header > nav.pc_menu > .menu_btn > li {
+  margin-left: 20px;
+}
+
+/* Place the menu toggle before the logo. */
+#wrap > header > p.logo {
+  left: calc(2% + 54px);
+}
+
+#wrap > header #toggle {
+  left: 2%;
+  right: auto !important;
+}
+
+/* Fix: dark mode control position */
+#wrap > header > div > .darkmode {
+  right: 7%;
+  top: 50%;
+  transform: translateY(-50%) scale(0.75);
+}
+@media screen and (max-width: 1200px) {
+  #wrap > header > div > .darkmode {
+    right: 20px;
+  }
+
+  #wrap > header > p.logo {
+    left: 69px;
+  }
+
+  #wrap > header #toggle {
+    left: 15px;
+  }
+}
+@media screen and (max-width: 768px) {
+  #wrap > header > div > .darkmode {
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%) scale(0.68);
+    transform-origin: center right;
+    z-index: 1001;
+  }
+
+}
+
+/* Fix: Remove empty space below footer */
+#wrap {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+/* 안내규정 본문이 1500px 미만 화면에서 잘리지 않도록 제한 */
+#wrap > section.page.guide-page {
+  width: min(1500px, 100%);
+  box-sizing: border-box;
+  padding-inline: 20px;
+}
+
+/* 1500px 미만 데스크톱에서 공지·제작의뢰 등 게시판 페이지가 잘리지 않도록 제한 */
+@media screen and (min-width: 769px) {
+  #wrap > section.page {
+    width: min(1500px, 100%);
+    box-sizing: border-box;
+    padding-inline: 20px;
+  }
+}
+
+/* Shared Korean/Japanese language control. */
+#wrap > header > .language-switch {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1002;
+  width: 82px;
+  height: 34px;
+  padding: 0 5px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  background: #000;
+  color: #fff;
+  font-size: 13px;
+}
+#wrap .translation-note {
+  padding: 0;
+  display: block;
+  margin: 12px 0;
+  font-size: 13px;
+  line-height: 1.6;
+  opacity: 0.8;
+}
+html[lang="ja"] #wrap > section.page,
+html[lang="ja"] #wrap > section.home,
+html[lang="ja"] #wrap > section.introduce {
+  overflow-wrap: anywhere;
+  line-break: strict;
+  word-break: normal;
+}
+@media screen and (max-width: 1200px) {
+  #wrap > header > .language-switch { right: 100px; }
+}
+@media screen and (max-width: 480px) {
+  #wrap > header > p.logo { max-width: calc(100vw - 260px); }
+}
+html[lang="ja"] .hyperlink_page .line-ja-label {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+}
