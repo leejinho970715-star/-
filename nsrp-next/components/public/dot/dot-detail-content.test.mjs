@@ -36,6 +36,7 @@ test("an operator without a logo renders its name without a broken placeholder i
   }));
   assert.match(html, /검수운영사/);
   assert.doesNotMatch(html, /<img/);
+  assert.ok(html.includes('<span class="rail-dot-operators__years">(2026)</span>'));
 });
 
 function renderOperatorFilters(count) {
@@ -60,6 +61,8 @@ test("operator filters expose which button is selected", () => {
 
   assert.equal((html.match(/aria-pressed="true"/g) ?? []).length, 1);
   assert.equal((html.match(/aria-pressed="false"/g) ?? []).length, 2);
+  assert.ok(html.includes('<img src="/images/placeholder.png" alt=""/>'));
+  assert.ok(html.includes('<span class="rail-dot-operators__name">Operator 1</span>'));
 });
 
 test("operator filters remain in the same wrapping grid for one, two, and many items", () => {

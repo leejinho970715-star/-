@@ -949,17 +949,13 @@ export function DotDetailContent({ data, lineName }: DotDetailContentProps) {
               onClick={() => handleManageClick(manage)}
               aria-pressed={selectedManageId === manage.trainManageId}
             >
-              <figure>
-                {manage.filePath && <img
-                  src={manage.filePath}
-                  alt={t(manage.title)}
-                />}
-                <figcaption>
-                  {t(manage.title)}
-                  <br />
-                  ({manage.year})
-                </figcaption>
-              </figure>
+              {manage.filePath && (
+                <span className="rail-dot-operators__mark">
+                  <img src={manage.filePath} alt="" />
+                </span>
+              )}
+              <span className="rail-dot-operators__name">{t(manage.title)}</span>
+              {manage.year && <span className="rail-dot-operators__years">({manage.year})</span>}
             </button>
           </li>
         ))}
