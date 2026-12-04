@@ -10,13 +10,14 @@
   align-items: center;
   gap: 0.45rem;
   padding: 0.5rem 0.9rem;
-  border: 1px solid var(--rail-line);
+  border: 1px solid var(--rail-chrome-line);
   border-radius: 999px;
-  color: var(--rail-ink);
+  background: var(--rail-chrome);
+  color: var(--rail-chrome-ink);
   font-size: 0.875rem;
   font-weight: 550;
 }
-.inquiryPage .findLink:hover { background: var(--rail-lime); color: var(--rail-navy); }
+.inquiryPage .findLink:hover { background: var(--rail-chrome-active); }
 :global(#wrap) > section.inquiryPage.inquiryFormPage {
   max-width: 54rem;
   min-height: 0;
@@ -62,8 +63,8 @@
   border-radius: 0.75rem;
 }
 .hiddenInput { display: none; }
-.inquiryPage .field .fileButton { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding-inline: 0.8rem; border: 1px solid var(--rail-line); border-radius: 0.65rem; background: var(--rail-surface); color: var(--rail-ink); cursor: pointer; }
-.inquiryPage .field .fileButton:hover { border-color: var(--rail-muted); }
+.inquiryPage .field .fileButton { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding-inline: 0.8rem; border: 1px solid var(--rail-chrome-line); border-radius: 0.65rem; background: var(--rail-chrome); color: var(--rail-chrome-ink); cursor: pointer; }
+.inquiryPage .field .fileButton:hover { background: var(--rail-chrome-active); }
 .previewList { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
 .previewItem { position: relative; display: flex; min-width: 76px; min-height: 76px; align-items: center; justify-content: center; border: 1px solid #d2d2d2; background: #f7f7f7; }
 .previewButton { width: 76px; height: 76px; border: 0 !important; padding: 0 !important; background: transparent !important; }
@@ -208,24 +209,19 @@
 
 .inquiryPage .submitActions button,
 .inquiryPage .listTools button,
-.inquiryPage .loginForm button {
-  border-color: transparent;
+.inquiryPage .loginForm button,
+.inquiryPage .pagination button,
+.inquiryPage .listFooter button {
+  border: 1px solid var(--rail-chrome-line);
   border-radius: 999px;
-  background-color: var(--rail-lime);
-  color: var(--rail-navy);
+  background-color: var(--rail-chrome);
+  color: var(--rail-chrome-ink);
   font-weight: 600;
 }
 .inquiryPage .submitActions button:not(:disabled):hover,
 .inquiryPage .listTools button:not(:disabled):hover,
-.inquiryPage .loginForm button:not(:disabled):hover { background-color: var(--rail-lime-hover); }
-.inquiryPage .pagination button,
-.inquiryPage .listFooter button {
-  border: 1px solid var(--rail-line);
-  border-radius: 999px;
-  background-color: var(--rail-surface);
-  color: var(--rail-ink);
-}
+.inquiryPage .loginForm button:not(:disabled):hover,
 .inquiryPage .pagination button:not(:disabled):hover,
-.inquiryPage .listFooter button:not(:disabled):hover { background-color: var(--rail-lime); color: var(--rail-navy); }
+.inquiryPage .listFooter button:not(:disabled):hover { background-color: var(--rail-chrome-active); }
 
 :global(html[lang="ja"]) .headingRow p { line-height: 1.8; }
