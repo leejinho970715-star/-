@@ -1,0 +1,45 @@
+.logo {
+  background-image: none !important;
+  text-indent: 0 !important;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 50px;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.brand img {
+  flex-shrink: 0;
+  width: 55px;
+  height: 50px;
+}
+
+.wordmark {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: inherit;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.wordmark strong {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+.wordmark > span {
+  font-size: 9px;
+  letter-spacing: 0.5px;
+}
+
+@media screen and (max-width: 1250px) {
+  .header .wordmark {
+    display: none;
+  }
+}

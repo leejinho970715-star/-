@@ -1,0 +1,302 @@
+{
+  "groups": [
+    {
+      "type": "기차",
+      "country": "한국",
+      "lines": [
+        {
+          "trainLineId": 1,
+          "trainLineName": "기관차",
+          "logoPath": null,
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 2,
+          "trainLineName": "고속철도",
+          "logoPath": null,
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 3,
+          "trainLineName": "디젤 · 전기동차",
+          "logoPath": null,
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 4,
+          "trainLineName": "객차",
+          "logoPath": null,
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 5,
+          "trainLineName": "화물열차",
+          "logoPath": null,
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 6,
+          "trainLineName": "보선차량",
+          "logoPath": null,
+          "logoScale": 100
+        }
+      ]
+    },
+    {
+      "type": "지하철",
+      "country": "한국",
+      "lines": [
+        {
+          "trainLineId": 7,
+          "trainLineName": "1호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740181083_1__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 8,
+          "trainLineName": "2호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740221791_2__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 9,
+          "trainLineName": "3호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740454096_3__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 10,
+          "trainLineName": "4호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740274473_4__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 11,
+          "trainLineName": "5호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740297259_5__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 12,
+          "trainLineName": "6호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740384526_6__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 13,
+          "trainLineName": "7호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740401043_7__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 14,
+          "trainLineName": "8호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740419057_8__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 15,
+          "trainLineName": "9호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740482484_9__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 16,
+          "trainLineName": "수인분당선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740501622____.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 17,
+          "trainLineName": "신분당선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740520847_____.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 18,
+          "trainLineName": "공항철도",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740540034_____.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 19,
+          "trainLineName": "경의중앙선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740574976______.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 20,
+          "trainLineName": "경춘선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740596663____.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 21,
+          "trainLineName": "경강선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740615260____.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 44,
+          "trainLineName": "서해선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740807323____.svg",
+          "logoScale": 100
+        }
+      ]
+    },
+    {
+      "type": "시외철도",
+      "country": "한국",
+      "lines": [
+        {
+          "trainLineId": 61,
+          "trainLineName": "인천1호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775744010431___1__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 28,
+          "trainLineName": "인천2호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740887512___2__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 62,
+          "trainLineName": "부산1호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775744034586___1__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 63,
+          "trainLineName": "부산2호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775744063968___2__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 64,
+          "trainLineName": "부산3호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775744111457___3__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 65,
+          "trainLineName": "동해선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775744134428____.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 66,
+          "trainLineName": "대구1호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775744156415___1__.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 67,
+          "trainLineName": "대구2호선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775744171324___2__.svg",
+          "logoScale": 100
+        }
+      ]
+    },
+    {
+      "type": "경전철",
+      "country": "한국",
+      "lines": [
+        {
+          "trainLineId": 29,
+          "trainLineName": "용인에버라인",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740925138_______.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 30,
+          "trainLineName": "우이신설선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775740941423______.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 56,
+          "trainLineName": "위례선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775742306032____.svg",
+          "logoScale": 100
+        }
+      ]
+    },
+    {
+      "type": "GTX",
+      "country": "한국",
+      "lines": []
+    },
+    {
+      "type": "미개통",
+      "country": "한국",
+      "lines": [
+        {
+          "trainLineId": 55,
+          "trainLineName": "신안산선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775742263772_____.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 57,
+          "trainLineName": "동탄인덕원선",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775742448287_______.svg",
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 60,
+          "trainLineName": "동탄도시철도",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775742691506_______.svg",
+          "logoScale": 100
+        }
+      ]
+    },
+    {
+      "type": "국가철도공단",
+      "country": "한국",
+      "lines": [
+        {
+          "trainLineId": 33,
+          "trainLineName": "공단기관차",
+          "logoPath": null,
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 34,
+          "trainLineName": "공단화물열차",
+          "logoPath": null,
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 35,
+          "trainLineName": "공단보선열차",
+          "logoPath": null,
+          "logoScale": 100
+        },
+        {
+          "trainLineId": 36,
+          "trainLineName": "한국철도기술연구소",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1775743468973____.png",
+          "logoScale": 100
+        }
+      ]
+    },
+    {
+      "type": "기타",
+      "country": "한국",
+      "lines": [
+        {
+          "trainLineId": 72,
+          "trainLineName": "철도박물관",
+          "logoPath": "https://assets.nsrp.co.kr/train-line-logos/1776250144310___.png",
+          "logoScale": 100
+        }
+      ]
+    },
+    {
+      "type": "ㅇ",
+      "country": "한국",
+      "lines": []
+    }
+  ]
+}

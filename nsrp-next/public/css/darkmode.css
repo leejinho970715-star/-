@@ -1,0 +1,365 @@
+@charset "utf-8";
+
+/* ===== Darkmode Toggle ===== */
+.darkmode > .inner {
+	position: relative;
+	display: inline-flex;
+	padding: 10px;
+	border-radius: 1.5em;
+	background-color: rgba(0, 0, 0, 0.1);
+}
+.darkmode label {
+	cursor: pointer;
+}
+.darkmode label:first-of-type {
+	padding: 5px 5px 5px 10px;
+	border-radius: 50% 0 0 50%;
+}
+.darkmode label:last-of-type {
+	padding: 5px 10px 5px 5px;
+	border-radius: 0 50% 50% 0;
+}
+.darkmode i {
+	font-size: 1.5em;
+	color: #fff;
+}
+.darkmode input[type='radio'] {
+	display: none;
+}
+.darkmode input[type='radio']:checked + label > i {
+	color: #fff;
+	transition: all 0.35s ease-in-out;
+}
+.darkmode .darkmode-bg {
+	width: 39px;
+	height: 40px;
+	position: absolute;
+	left: 5px;
+	top: 5px;
+	border-radius: 50px 15px 15px 50px;
+	z-index: -1;
+	transition: all 0.35s ease-in-out;
+	background-color: #4672fe;
+}
+#toggle-radio-dark:checked ~ .darkmode-bg {
+	border-radius: 15px 50px 50px 15px;
+	top: 5px;
+	left: 44px;
+}
+
+body[data-darkmode='on'] .darkmode > .inner {
+	background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* ===== Dark Mode: Global ===== */
+body[data-darkmode='on'] {
+	background-color: #303030 !important;
+	color: #fff !important;
+}
+
+body[data-darkmode='on'] #wrap {
+	background-color: #303030;
+}
+
+/* ===== Header ===== */
+body[data-darkmode='on'] header {
+	background-color: #000 !important;
+}
+body[data-darkmode='on'] header.fixed {
+	background-color: #000 !important;
+}
+body[data-darkmode='on'] .pc_menu .menu_btn li a {
+	color: #fff !important;
+}
+body[data-darkmode='on'] .pc_menu .menu_btn li a:hover {
+	color: #fff !important;
+}
+body[data-darkmode='on'] #overlay {
+	background-color: rgba(22, 33, 62, 0.95) !important;
+}
+body[data-darkmode='on'] .gnb li a {
+	color: #fff !important;
+}
+
+/* ===== Intro / Home Section ===== */
+body[data-darkmode='on'] section.home,
+body[data-darkmode='on'] section.introduce {
+	background-color: #303030 !important;
+	color: #fff !important;
+}
+body[data-darkmode='on'] section.home h2,
+body[data-darkmode='on'] section.introduce h2,
+body[data-darkmode='on'] section.home p,
+body[data-darkmode='on'] section.introduce p {
+	color: #fff !important;
+}
+body[data-darkmode='on'] .floating-sidebar {
+	background-color: #252525 !important;
+	border: 1px solid #fff;
+	box-shadow: 0 0 10px rgba(255, 255, 255, 0.12);
+}
+body[data-darkmode='on'] .floating-sidebar a {
+	color: #fff !important;
+}
+body[data-darkmode='on'] .floating-sidebar a:hover {
+	background-color: #444 !important;
+}
+
+/* ===== Announcement / Notice ===== */
+body[data-darkmode='on'] #announcement {
+	color: #fff;
+}
+body[data-darkmode='on'] #announcement .apply {
+	border-color: #fff !important;
+	background-color: #3a3a3a !important;
+}
+body[data-darkmode='on'] #announcement .board {
+	background-color: #3a3a3a !important;
+}
+body[data-darkmode='on'] #announcement .board h3 {
+	color: #fff !important;
+}
+body[data-darkmode='on'] #announcement .board h3::after {
+	background-color: #fff !important;
+}
+body[data-darkmode='on'] #announcement .board p {
+	color: #fff !important;
+}
+body[data-darkmode='on'] #announcement .apply dl dt {
+	background-color: #303030 !important;
+}
+body[data-darkmode='on'] #announcement .apply dl dt a {
+	color: #fff !important;
+	border-bottom-color: #fff !important;
+}
+body[data-darkmode='on'] #announcement .apply dl dt.on {
+	background-color: #4a4a4a !important;
+}
+body[data-darkmode='on'] #announcement .apply dl dt.on a {
+	color: #fff !important;
+}
+body[data-darkmode='on'] #announcement .apply dl dd {
+	background-color: #303030 !important;
+}
+body[data-darkmode='on'] #announcement .apply dl dd .post {
+	color: #fff !important;
+}
+
+/* ===== Hyperlink Page (dot list) ===== */
+body[data-darkmode='on'] section.hyperlink_page {
+	background-color: #303030 !important;
+	border-color: #fff !important;
+}
+body[data-darkmode='on'] section.hyperlink_page ul {
+	border-color: #fff !important;
+}
+body[data-darkmode='on'] section.hyperlink_page li a {
+	color: #fff !important;
+}
+
+/* ===== Dot Detail Page ===== */
+body[data-darkmode='on'] section.dote {
+	background-color: #303030 !important;
+}
+body[data-darkmode='on'] section.dote .bgi {
+	background-color: #3a3a3a !important;
+}
+body[data-darkmode='on'] section.dote h2 a,
+body[data-darkmode='on'] section.dote p a {
+	color: #fff !important;
+}
+body[data-darkmode='on'] .hyperlink_dote figcaption {
+	color: #fff !important;
+}
+
+/* ===== Tables (inquiry, notice detail, guide) ===== */
+body[data-darkmode='on'] .page table {
+	border-color: #444 !important;
+}
+body[data-darkmode='on'] .page table th,
+body[data-darkmode='on'] .page table .th {
+	background-color: #3a3a3a !important;
+	color: #fff !important;
+	border-color: #444 !important;
+}
+body[data-darkmode='on'] .page table td {
+	background-color: #303030 !important;
+	color: #fff !important;
+	border-color: #444 !important;
+}
+body[data-darkmode='on'] .page table caption {
+	color: #fff !important;
+}
+body[data-darkmode='on'] .page table caption h2 {
+	color: #fff !important;
+}
+body[data-darkmode='on'] .page table caption p {
+	color: #fff !important;
+}
+body[data-darkmode='on'] .notice-page,
+body[data-darkmode='on'] .notice-page h2,
+body[data-darkmode='on'] .notice-page h3,
+body[data-darkmode='on'] .notice-page h4,
+body[data-darkmode='on'] .notice-page table a {
+	color: #fff !important;
+}
+body[data-darkmode='on'] .notice-page .hr1,
+body[data-darkmode='on'] .notice-page table,
+body[data-darkmode='on'] .notice-page table th,
+body[data-darkmode='on'] .notice-page table td,
+body[data-darkmode='on'] .notice-meta {
+	border-color: #fff !important;
+}
+body[data-darkmode='on'] .notice-page .hr1 {
+	background-color: #fff !important;
+}
+body[data-darkmode='on'] .notice-meta {
+	color: #fff !important;
+}
+body[data-darkmode='on'] .notice-attachments {
+	background-color: #3a3a3a !important;
+	border: 1px solid #fff;
+}
+body[data-darkmode='on'] .notice-attachments a {
+	color: #fff !important;
+}
+body[data-darkmode='on'] .notice-page .num a,
+body[data-darkmode='on'] .notice-page .num strong,
+body[data-darkmode='on'] .notice-page select,
+body[data-darkmode='on'] .notice-page input {
+	color: #fff !important;
+}
+body[data-darkmode='on'] .notice-page input::placeholder {
+	color: #fff !important;
+}
+
+/* ===== Form Inputs ===== */
+body[data-darkmode='on'] input[type='text'],
+body[data-darkmode='on'] input[type='email'],
+body[data-darkmode='on'] input[type='password'],
+body[data-darkmode='on'] input[type='search'],
+body[data-darkmode='on'] textarea,
+body[data-darkmode='on'] select {
+	background-color: #404040 !important;
+	color: #e0e0e0 !important;
+	border-color: #555 !important;
+}
+body[data-darkmode='on'] input::placeholder,
+body[data-darkmode='on'] textarea::placeholder {
+	color: #888 !important;
+}
+
+/* ===== Buttons ===== */
+body[data-darkmode='on'] .btnblack .Btn,
+body[data-darkmode='on'] .btnblack button {
+	background-color: #4a4a4a !important;
+	color: #fff !important;
+	border-color: #4a4a4a !important;
+}
+
+/* ===== Notice / Guide List ===== */
+body[data-darkmode='on'] .board_list {
+	background-color: #303030 !important;
+}
+body[data-darkmode='on'] .board_list li {
+	border-color: #fff !important;
+}
+body[data-darkmode='on'] .board_list li a {
+	color: #fff !important;
+}
+body[data-darkmode='on'] .board_list li a:hover {
+	color: #fff !important;
+}
+body[data-darkmode='on'] .board_view {
+	background-color: #303030 !important;
+	color: #fff !important;
+}
+body[data-darkmode='on'] .board_view .post {
+	color: #fff !important;
+}
+
+/* ===== Pagination ===== */
+body[data-darkmode='on'] .pagination a,
+body[data-darkmode='on'] .paging a {
+	color: #fff !important;
+	background-color: #303030 !important;
+	border-color: #444 !important;
+}
+body[data-darkmode='on'] .pagination a.active,
+body[data-darkmode='on'] .paging a.active,
+body[data-darkmode='on'] .pagination .on,
+body[data-darkmode='on'] .paging .on {
+	background-color: #4a4a4a !important;
+	color: #fff !important;
+}
+
+/* ===== Footer ===== */
+body[data-darkmode='on'] footer {
+	background-color: #000 !important;
+	color: #fff !important;
+}
+body[data-darkmode='on'] footer address {
+	color: #fff !important;
+}
+body[data-darkmode='on'] footer address a,
+body[data-darkmode='on'] footer .sns-logo a,
+body[data-darkmode='on'] footer .title-link-icons a {
+	color: #fff !important;
+}
+body[data-darkmode='on'] footer .sns-logo p {
+	color: #fff !important;
+}
+
+/* ===== bg_train section ===== */
+body[data-darkmode='on'] section.bg_train {
+	background-color: #3a3a3a !important;
+}
+
+/* ===== Scrollbar ===== */
+body[data-darkmode='on'] ::-webkit-scrollbar {
+	background-color: #303030;
+}
+body[data-darkmode='on'] ::-webkit-scrollbar-thumb {
+	background-color: #444;
+	border-radius: 4px;
+}
+
+/* ===== Links ===== */
+body[data-darkmode='on'] a {
+	color: #8ab4f8;
+}
+body[data-darkmode='on'] a:hover {
+	color: #aecbfa;
+}
+
+/* ===== Topbar / Underbar aside ===== */
+body[data-darkmode='on'] aside.topbar,
+body[data-darkmode='on'] aside.underbar {
+	background-color: #000 !important;
+	border: 1px solid #fff !important;
+}
+
+/* ===== Question table specific ===== */
+body[data-darkmode='on'] table.question {
+	background-color: #303030 !important;
+	border-color: #fff !important;
+}
+body[data-darkmode='on'] table.question th.th {
+	background-color: #3a3a3a !important;
+}
+
+/* ===== Transition for smooth toggle ===== */
+body {
+	transition: background-color 0.3s ease, color 0.3s ease;
+}
+#wrap,
+header,
+footer,
+section,
+table,
+table th,
+table td,
+input,
+textarea {
+	transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
