@@ -14,6 +14,7 @@ export function NoticeSection() {
     <section className="rail-notices" aria-labelledby="rail-notice-heading">
       <div className="rail-notices__header">
         <h2 id="rail-notice-heading">{t("공지사항")}</h2>
+        <p>{t("사이트 운영 소식과 새로 올라온 공지를 확인해 보세요.")}</p>
         <Link href={href("/notice")}>{t("전체 공지")} <ArrowRight size={17} aria-hidden="true" /></Link>
       </div>
       {boards.length > 0 ? (
