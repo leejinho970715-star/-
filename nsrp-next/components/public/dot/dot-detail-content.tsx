@@ -15,7 +15,6 @@ const TRAIN_DOT_TABLE_HEIGHT = 57;
 const TRACK_HEIGHT = 3;
 const DIVIDER_WIDTH = 1;
 const TRACK_COLOR = "#6E391A";
-const TRAIN_BACKGROUND_COLOR = "#00c6ff";
 const TABLE_CELL_BACKGROUND_COLOR = "#e4e2e2";
 const TABLE_FONT_SIZE = "12px";
 const LABEL_CELL_WIDTH = 84;
@@ -23,9 +22,8 @@ const LABEL_TEXT_PADDING = 4;
 const REMARKS_COLUMN_WIDTH = 120;
 const CELL_HEIGHT = 18;
 
-// The sky and the track are painted on a box inside the cell, not on the cell itself: collapsed table
-// borders put cell edges on half pixels, so a cell background blurs into the borders at 100%/125%/150%
-// display scaling (a mixed line under the top border and above the track). The inner box sits on whole pixels.
+// The sky spans the whole row. The track stays in the inner box because collapsed cell
+// borders can put the bottom edge on a half pixel at common display scales.
 // The track stays inside the box so layers with and without a remark keep the same row height.
 const TRAIN_ROW_HEIGHT = TRAIN_DOT_TABLE_HEIGHT + TRACK_HEIGHT;
 const trainBackdropStyle: React.CSSProperties = {
@@ -35,7 +33,6 @@ const trainBackdropStyle: React.CSSProperties = {
   display: "flex",
   alignItems: "flex-end",
   justifyContent: "center",
-  backgroundColor: TRAIN_BACKGROUND_COLOR,
   backgroundImage: `linear-gradient(to top, ${TRACK_COLOR} ${TRACK_HEIGHT}px, transparent ${TRACK_HEIGHT}px)`,
 };
 
@@ -493,7 +490,7 @@ function TrainDisplayFull({
           {sectionTitle !== undefined && (
             <TrainRemarksHeading title={sectionTitle} trainColumns={1 + rowWidths.length + Number(hasTrailingSpacer)} showRemark={showRemarksColumn} />
           )}
-          <tr>
+          <tr className={hasTrainRows(composition) ? "rail-train-sky" : undefined}>
             <td
               style={getCompositionCellStyle(compositionCellWidth, {
                 borderTop: "none",
@@ -614,7 +611,7 @@ function TrainDisplayImageOnly({
           {sectionTitle !== undefined && (
             <TrainRemarksHeading title={sectionTitle} trainColumns={Math.max(1, trainColumns)} showRemark={showRemarksColumn} />
           )}
-          <tr>
+          <tr className={hasTrainRows(composition) ? "rail-train-sky" : undefined}>
             {sectionTitle !== undefined && trainColumns === 0 && <td style={cellStyle} />}
             {hasCompositionImage && (
               <td
@@ -699,7 +696,7 @@ function TrainDisplayImageWithNumber({
           {sectionTitle !== undefined && (
             <TrainRemarksHeading title={sectionTitle} trainColumns={Math.max(1, trainColumns)} showRemark={showRemarksColumn} />
           )}
-          <tr>
+          <tr className={hasTrainRows(composition) ? "rail-train-sky" : undefined}>
             {sectionTitle !== undefined && trainColumns === 0 && <td rowSpan={2} style={cellStyle} />}
             {hasCompositionImage && (
               <td

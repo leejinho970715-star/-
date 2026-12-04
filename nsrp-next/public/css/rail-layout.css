@@ -505,6 +505,7 @@ body[data-darkmode="on"] #wrap { background-color: var(--rail-background); }
 .rail-dot-operators button[aria-pressed="true"] { border-color: var(--rail-chrome-line); background: var(--rail-chrome); color: var(--rail-chrome-ink); }
 .rail-dot-operators img { width: auto; max-width: 100%; height: auto; max-height: 3.25rem; margin: 0 auto 0.35rem; object-fit: contain; }
 .rail-dot-strip { max-width: 100%; overflow-x: auto; overscroll-behavior-inline: contain; }
+.rail-train-sky { background: #e0f1fc url("../images/rail-formation-sky.webp") center 48% / cover no-repeat; }
 
 #wrap > .rail-introduction {
   width: min(100% - var(--rail-gutter) * 2, 65rem);

@@ -135,6 +135,8 @@ test("remarks attach to the last vehicle without a width-alignment filler", () =
   };
   const html = renderToStaticMarkup(React.createElement(DotDetailContent, { data }));
   assert.doesNotMatch(html, /<td style="width:208px;min-width:208px;max-width:208px;height:57px;background-color:#00c6ff/);
+  assert.equal((html.match(/<tr class="rail-train-sky">/g) ?? []).length, 2);
+  assert.doesNotMatch(html, /data-train-backdrop="true" style="[^"]*background-color:/);
   assert.match(html, /border:1pt solid #000/);
   assert.doesNotMatch(html, /box-shadow:inset/);
   // With cars, the 편성사진 is pinned to the cell edges so no background strip shows above or below it.
