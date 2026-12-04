@@ -506,7 +506,7 @@ body[data-darkmode="on"] #wrap { background-color: var(--rail-background); }
   gap: 0.2rem;
   padding: 0.4rem 0.4rem 0.55rem;
   border: 2px solid transparent;
-  border-radius: 4px;
+  border-radius: 1rem;
   background: transparent;
   color: var(--rail-ink);
   text-align: center;
