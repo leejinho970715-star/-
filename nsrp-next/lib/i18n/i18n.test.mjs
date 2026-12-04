@@ -65,10 +65,14 @@ test("page metadata identifies each language and excludes private inquiry pages 
   const { pageMetadata } = loadI18n("metadata");
   const publicPage = pageMetadata("ja", "공지사항", "/notice/13");
   assert.equal(publicPage.title, "お知らせ | 新ソウル工廠");
-  assert.equal(publicPage.alternates.canonical, "/ja/notice/13");
-  assert.equal(publicPage.alternates.languages.ko, "/notice/13");
-  assert.equal(publicPage.alternates.languages.ja, "/ja/notice/13");
-  assert.equal(publicPage.robots, undefined);
+  assert.equal(publicPage.alternates.canonical, "https://nsrp.co.kr/ja/notice/13");
+  assert.equal(publicPage.alternates.languages.ko, "https://nsrp.co.kr/notice/13");
+  assert.equal(publicPage.alternates.languages.ja, publicPage.alternates.canonical);
+  assert.equal(publicPage.openGraph.url, publicPage.alternates.canonical);
+  assert.equal(publicPage.openGraph.images[0].url, "https://nsrp.co.kr/images/og-image.png");
+  assert.equal(publicPage.openGraph.locale, "ja_JP");
+  assert.equal(publicPage.twitter.card, "summary_large_image");
+  assert.equal(publicPage.robots.index, true);
   assert.equal(pageMetadata("ja", "제작의뢰", "/inquiry/123").robots.index, false);
   assert.equal(pageMetadata("ko", "작성한 글 찾기", "/inquiry/find").robots.index, false);
 });

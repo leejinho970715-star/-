@@ -1,22 +1,35 @@
 .inquiryPage { min-height: 720px; box-sizing: border-box; }
 .inquiryPage span { padding-bottom: 0; }
 .inquiryPage a { margin: 0; }
-.headingRow { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: clamp(1rem, 3vw, 2rem); }
-.headingRow h2 { margin-bottom: 14px; }
-.headingRow p { font-size: 17px; }
-.inquiryPage .findLink { display: inline-flex !important; align-items: center; gap: 8px; margin-top: 34px; color: inherit; font-size: 16px; font-weight: 600; }
+.headingRow { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: clamp(1.5rem, 4vw, 2.5rem); }
+.headingRow h2 { margin-bottom: 0.5rem; font-weight: 600; }
+.headingRow p { color: var(--rail-muted); font-size: clamp(0.95rem, 2vw, 1.0625rem); }
+.inquiryPage .findLink {
+  display: inline-flex !important;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--rail-line);
+  border-radius: 999px;
+  color: var(--rail-ink);
+  font-size: 0.875rem;
+  font-weight: 550;
+}
+.inquiryPage .findLink:hover { background: var(--rail-lime); color: var(--rail-navy); }
 :global(#wrap) > section.inquiryPage.inquiryFormPage {
-  max-width: 58rem;
-  padding: clamp(1.5rem, 4vw, 3rem) clamp(1.25rem, 4vw, 3rem);
+  max-width: 54rem;
+  min-height: 0;
+  padding: clamp(1.75rem, 5vw, 3.5rem) clamp(1.5rem, 5vw, 3.5rem);
 }
 .formFields {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(1.15rem, 2.6vw, 1.85rem);
-  padding-top: clamp(1rem, 2.5vw, 1.75rem);
+  gap: clamp(1.5rem, 3vw, 2rem) clamp(1rem, 3vw, 1.5rem);
+  padding-top: clamp(1.5rem, 4vw, 2rem);
   border-top: 1px solid var(--rail-line);
 }
-.field { display: grid; gap: 0.6rem; min-width: 0; }
+.field { display: grid; align-content: start; gap: 0.6rem; min-width: 0; }
 .fieldWide { grid-column: 1 / -1; }
 .field > span { color: var(--rail-ink); font-weight: 600; }
 .inquiryPage .field > input:not([type="file"]),
@@ -24,37 +37,53 @@
   box-sizing: border-box;
   width: 100%;
   min-width: 0;
-  min-height: 3rem;
-  padding: 0.75rem 1rem;
+  min-height: 3.125rem;
+  padding: 0.8rem 1rem;
   border: 1px solid var(--rail-line);
   border-radius: 0.7rem;
-  background: var(--rail-surface);
+  background: color-mix(in srgb, var(--rail-ink) 3%, var(--rail-surface));
   color: var(--rail-ink);
   font: inherit;
   line-height: 1.5;
 }
-.inquiryPage .field > textarea { min-height: 10rem; padding-top: 0.95rem; resize: vertical; }
-.fieldHint { margin-top: 8px; color: #666; font-size: 13px; }
+.inquiryPage .field > textarea { min-height: 10rem; padding-block: 0.95rem; resize: vertical; }
+.inquiryPage .field > :is(input:not([type="file"]), textarea):focus-visible {
+  outline: 2px solid var(--rail-muted);
+  outline-offset: 2px;
+}
+.fieldHint { color: var(--rail-muted); font-size: 0.8125rem; line-height: 1.5; overflow-wrap: anywhere; }
+.attachmentPicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 0.9rem;
+  padding: 0.85rem;
+  border: 1px dashed var(--rail-line);
+  border-radius: 0.75rem;
+}
 .hiddenInput { display: none; }
-.inquiryPage .field .fileButton { justify-self: start; min-width: 110px; height: 44px; padding-inline: 1.1rem; border: 1px solid var(--rail-line); border-radius: 0.65rem; background: var(--rail-surface); color: var(--rail-ink); cursor: pointer; }
+.inquiryPage .field .fileButton { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding-inline: 0.8rem; border: 1px solid var(--rail-line); border-radius: 0.65rem; background: var(--rail-surface); color: var(--rail-ink); cursor: pointer; }
+.inquiryPage .field .fileButton:hover { border-color: var(--rail-muted); }
 .previewList { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
 .previewItem { position: relative; display: flex; min-width: 76px; min-height: 76px; align-items: center; justify-content: center; border: 1px solid #d2d2d2; background: #f7f7f7; }
 .previewButton { width: 76px; height: 76px; border: 0 !important; padding: 0 !important; background: transparent !important; }
 .previewButton img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .fileName { max-width: 180px; padding: 14px; overflow-wrap: anywhere; font-size: 13px; }
 .removeButton { position: absolute; top: -9px; right: -9px; display: grid; width: 24px !important; min-width: 24px !important; height: 24px !important; place-items: center; border: 1px solid #aaa !important; border-radius: 50% !important; padding: 0 !important; background: #fff !important; color: #222 !important; }
-.submitActions { display: flex; justify-content: center; margin: 30px 0 80px; }
-.inquiryPage .submitActions button { display: flex; align-items: center; justify-content: center; width: 220px; max-width: 100%; height: 54px; padding-inline: 1.25rem; font-size: 17px; line-height: 1; }
+.submitActions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 0.75rem 1rem; margin-top: 1.75rem; }
+.inquiryPage .submitActions button { display: flex; align-items: center; justify-content: center; min-width: min(10rem, 100%); min-height: 3.125rem; padding-inline: 1.25rem; font-size: 1rem; line-height: 1; }
+.submitError { margin-top: 1.25rem; color: #b42318; }
+:global(body[data-darkmode="on"]) .submitError { color: #ffaaa3; }
 .modal { position: fixed; inset: 0; z-index: 2000; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(0, 0, 0, 0.78); }
 .modalBody { position: relative; max-width: min(1200px, 100%); max-height: 100%; }
 .modalBody img { display: block; max-width: 100%; max-height: calc(100vh - 48px); object-fit: contain; background: #fff; }
 .modalBody button { position: absolute; top: 10px; right: 10px; display: grid; width: 38px !important; min-width: 38px !important; height: 38px !important; place-items: center; border: 1px solid rgba(255, 255, 255, 0.65) !important; border-radius: 50% !important; padding: 0 !important; background: rgba(0, 0, 0, 0.75) !important; color: #fff !important; }
 
 @media (max-width: 768px) {
-  .headingRow { align-items: stretch; flex-direction: column; margin-bottom: 28px; }
-  .inquiryPage .findLink { align-self: flex-end; margin-top: 12px; }
+  .headingRow { align-items: flex-start; flex-direction: column; }
   .formFields { grid-template-columns: minmax(0, 1fr); }
-  .fieldHint { overflow-wrap: anywhere; }
+  .submitActions { justify-content: stretch; }
+  .inquiryPage .submitActions button { width: 100%; }
 }
 
 .detailArticle { margin-top: 34px; border-top: 2px solid #222; border-bottom: 1px solid #999; }

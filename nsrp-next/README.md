@@ -37,8 +37,10 @@ This project loads Pretendard locally with `next/font`.
 
 `pnpm build:pages` creates the static site in `pages-out` for the `/-` project URL.
 The build reads public railway details and notices from the official site and
-uses the included railway catalog and guide. On Pages, the inquiry links open
-the official site for submission and lookup.
+uses the included railway catalog and guide. The Pages inquiry form posts to
+the official site's intake endpoint and displays its response. Inquiry lookup
+opens on the official site. Canonical and sharing URLs use the GitHub Pages
+origin by default. Set `NEXT_PUBLIC_NSRP_PAGES_ORIGIN` for a different host.
 
 ## Learn More
 
