@@ -73,7 +73,8 @@ test("operator filters remain in the same wrapping grid for one, two, and many i
   }
 
   const css = fs.readFileSync(path.resolve("public/css/rail-layout.css"), "utf8");
-  assert.match(css, /\.rail-dot-operators\s*\{[^}]*grid-template-columns:\s*repeat\(auto-fit/);
+  assert.match(css, /\.rail-dot-operators\s*\{[^}]*grid-template-columns:\s*repeat\(auto-fill/);
+  assert.match(css, /\.rail-dot-operators button\s*\{[^}]*width:\s*100%/);
 });
 
 test("remark shares the train table instead of an outer fixed-width cell", () => {

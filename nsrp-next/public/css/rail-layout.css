@@ -485,27 +485,28 @@ body[data-darkmode="on"] #wrap { background-color: var(--rail-background); }
 .rail-dot-detail--empty { padding: clamp(1.25rem, 4vw, 2.5rem); border: 1px solid var(--rail-line); border-radius: var(--rail-radius); background: var(--rail-surface); }
 .rail-dot-detail--empty p { color: var(--rail-muted); }
 .rail-dot-operators {
+  --rail-operator-gap: clamp(0.5rem, 1.25vw, 1rem);
+  --rail-operator-mark-height: clamp(4.5rem, 6vw, 6rem);
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(7.75rem, 25%)), 1fr));
-  row-gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(8.25rem, calc((100% - 3 * var(--rail-operator-gap)) / 4))), 1fr));
+  gap: var(--rail-operator-gap);
   margin-bottom: 1.25rem;
 }
-.rail-dot-operators + .rail-dot-operators { margin-top: -0.25rem; }
+.rail-dot-operators + .rail-dot-operators { margin-top: calc(var(--rail-operator-gap) - 1.25rem); }
 .rail-dot-operators li {
   display: grid;
   min-width: 0;
-  justify-items: center;
-  padding-inline: 0.25rem;
 }
 .rail-dot-operators button {
   display: grid;
-  width: min(100%, 13.75rem);
-  min-height: 7.75rem;
-  grid-template-rows: 4.25rem minmax(1.1rem, auto) 1rem;
+  width: 100%;
+  min-width: 0;
+  min-height: clamp(8rem, 13vw, 10.5rem);
+  grid-template-rows: var(--rail-operator-mark-height) auto auto;
   justify-items: center;
   align-items: center;
-  gap: 0.2rem;
-  padding: 0.4rem 0.4rem 0.55rem;
+  gap: 0.3rem;
+  padding: 0.5rem 0.5rem 0.65rem;
   border: 2px solid transparent;
   border-radius: 1rem;
   background: transparent;
@@ -563,17 +564,17 @@ body[data-darkmode="on"] #wrap { background-color: var(--rail-background); }
 .rail-dot-operators button:hover .rail-dot-operators__name { text-decoration: underline; }
 .rail-dot-operators__mark {
   display: grid;
-  width: min(100%, 8.5rem);
+  width: min(100%, 11rem);
   height: 100%;
   grid-row: 1;
   place-items: center;
   padding: 0.2rem 0.35rem;
 }
-.rail-dot-operators__mark img { width: auto; max-width: 100%; height: auto; max-height: 4rem; object-fit: contain; }
+.rail-dot-operators__mark img { width: auto; max-width: 100%; height: auto; max-height: calc(var(--rail-operator-mark-height) - 0.4rem); object-fit: contain; }
 body[data-darkmode="on"] .rail-dot-operators__mark img { filter: drop-shadow(0 0 2px #ffffff70); }
 .rail-dot-operators__name {
   grid-row: 2;
-  font-size: 0.875rem;
+  font-size: clamp(0.875rem, 1.2vw, 1.0625rem);
   font-weight: 550;
   line-height: 1.3;
   word-break: keep-all;
@@ -583,7 +584,7 @@ body[data-darkmode="on"] .rail-dot-operators__mark img { filter: drop-shadow(0 0
 .rail-dot-operators__years {
   grid-row: 3;
   color: var(--rail-muted);
-  font-size: 0.75rem;
+  font-size: clamp(0.75rem, 1vw, 0.875rem);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
