@@ -295,6 +295,8 @@ body[data-darkmode="on"] #wrap { background-color: var(--rail-background); }
 }
 #wrap .rail-shortcuts a:hover { border-color: var(--rail-accent); background: var(--rail-soft); }
 .rail-shortcuts__icon { display: block; width: clamp(3rem, 5.5vw, 4.25rem); height: auto; object-fit: contain; }
+.rail-shortcuts__icon,
+.rail-about__features img { image-rendering: pixelated; }
 .rail-shortcuts__arrow {
   display: grid;
   place-items: center;
